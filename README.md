@@ -15,7 +15,7 @@ npx skills add LeonardSEO/github-viral-launch --skill github-viral-launch
 
 **A stronger launch starts before the announcement.** This skill examines the repo, identifies the highest-value improvements, and prepares a launch around an actual useful result. It pursues organic reach without promising stars or manufacturing engagement.
 
-[Read the skill](skills/github-viral-launch/SKILL.md) · [Watch the 8-second overview](assets/launch.mp4) · [See a worked example](docs/example-audit.md) · [Ask a question](https://github.com/LeonardSEO/github-viral-launch/discussions)
+[Read the skill](skills/github-viral-launch/SKILL.md) · [Watch the 8-second overview](assets/launch.mp4) · [See a CLI audit](docs/example-audit.md) · [See a documentation-only audit](docs/example-audit-docs-only.md) · [Ask a question](https://github.com/LeonardSEO/github-viral-launch/discussions)
 
 ## Use it
 
