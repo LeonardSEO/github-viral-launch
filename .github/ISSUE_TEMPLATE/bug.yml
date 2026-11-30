@@ -1,11 +1,23 @@
 name: Bug report
 description: Report an incorrect skill decision or broken installation.
 body:
+  - type: input
+    id: agent-version
+    attributes:
+      label: Agent and version
+      description: Which agent and version were you using, if known?
+      placeholder: "Example: Codex CLI 1.2.3"
+  - type: input
+    id: installer-version
+    attributes:
+      label: Installer version
+      description: Which version of the skills installer did you use, if known?
+      placeholder: "Example: skills 1.2.3"
   - type: textarea
     id: reproduce
     attributes:
       label: Reproduction
-      description: Agent/version, prompt, sanitized input, and steps. Never include secrets.
+      description: Provide the prompt, sanitized input, and steps. Never include secrets or private repository details.
     validations:
       required: true
   - type: textarea
