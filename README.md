@@ -21,6 +21,8 @@ npx skills add LeonardSEO/github-viral-launch --skill github-viral-launch
 
 You need Node.js/npm for the installer and an agent that supports SKILL.md. The installer lets you select your supported agent; the skill itself needs no API key or runtime dependency. GitHub credentials are needed only for operations that require access to your repositories.
 
+On Windows, follow the [PowerShell installation walkthrough](docs/install-windows.md).
+
 After installation, ask your agent:
 
 ```text
