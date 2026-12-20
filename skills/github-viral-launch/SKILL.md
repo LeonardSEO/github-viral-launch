@@ -1,7 +1,7 @@
 ---
 name: github-viral-launch
 description: Improve a GitHub repository's chances of organic viral growth using a fixed 16-point launch audit, compelling demos, a low-friction first run, and targeted distribution. Use for requests to make a repo go viral, grow GitHub stars, prepare an open-source launch, or audit launch readiness. Ordinary code releases and general SaaS marketing are outside this skill's focus.
-license: MIT
+license: MITNC-1.0
 ---
 
 # GitHub Viral Launch

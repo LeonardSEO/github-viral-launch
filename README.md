@@ -11,7 +11,7 @@ npx skills add LeonardSEO/github-viral-launch --skill github-viral-launch
 ![An animated overview of the skill: audit 16 launch points, improve the repository, prepare distribution. This is an explainer, not a recorded audit.](assets/launch.gif)
 
 [![Validate](https://github.com/LeonardSEO/github-viral-launch/actions/workflows/validate.yml/badge.svg)](https://github.com/LeonardSEO/github-viral-launch/actions/workflows/validate.yml)
-[![MIT License](https://img.shields.io/badge/license-MIT-black)](LICENSE)
+[![MITNC-1.0 License](https://img.shields.io/badge/license-MITNC--1.0-black)](LICENSE)
 
 **A stronger launch starts before the announcement.** This skill examines the repo, identifies the highest-value improvements, and prepares a launch around an actual useful result. It pursues organic reach without promising stars or manufacturing engagement.
 
@@ -74,4 +74,4 @@ Start with [CONTRIBUTING.md](CONTRIBUTING.md) and the [good first issues](https:
 
 An original synthesis of a 16-point open-source launch checklist, informed by [jonathimer/devmarketing-skills](https://github.com/jonathimer/devmarketing-skills/blob/main/skills/open-source-marketing/SKILL.md) and [samber/developer-relations-skills](https://github.com/samber/developer-relations-skills/blob/main/skills/oss-launch/SKILL.md). Neither is required or bundled.
 
-MIT © 2026 LeonardSEO. Icon and banner generated with OpenAI ImageGen; the editable animation uses [HyperFrames](https://github.com/heygen-com/hyperframes). [Asset provenance](docs/media.md).
+MITNC-1.0 © 2026 LeonardSEO. Icon and banner generated with OpenAI ImageGen; the editable animation uses [HyperFrames](https://github.com/heygen-com/hyperframes). [Asset provenance](docs/media.md).

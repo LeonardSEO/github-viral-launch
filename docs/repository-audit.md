@@ -8,7 +8,7 @@ Observed 2 November 2026. Angle: a reusable agent skill that turns a fixed check
 | 2 | One-liner | PASS | README.md names the audience, workflow, and result. |
 | 3 | One-command install | PASS | The public npx command installed the Codex skill into an isolated project; all four installed files matched the published package byte-for-byte. Other agents/Windows were not tested. |
 | 4 | Immediate trial/demo | PASS | README links directly to readable SKILL.md, a fictional worked audit, and the MP4 explainer. No signup needed to inspect the method. |
-| 5 | License | PASS | LICENSE is MIT, explicitly selected by the maintainer; skill frontmatter agrees. |
+| 5 | License | PASS | LICENSE is MITNC-1.0, explicitly selected by the maintainer; skill frontmatter agrees. |
 | 6 | Topics | PASS | Live topics configured: agent-skills, github, open-source, developer-tools, launch, codex, claude-code. |
 | 7 | Social preview | FAIL | `assets/banner.png` is 1280×640 and below 1 MB. GraphQL reports `usesCustomOpenGraphImage: false`. A signed-in maintainer must upload it in Settings → Social preview; the available browser session was logged out. |
 | 8 | CI | PASS | [Initial public run](https://github.com/LeonardSEO/github-viral-launch/actions/runs/41438198788) succeeded on commit ecf460c. It checks package structure, all 16 points, and repository-local Markdown links; it does not prove skill effectiveness. |

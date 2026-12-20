@@ -23,4 +23,4 @@ npm run render -- --output ../../assets/launch.mp4
 ffmpeg -i ../../assets/launch.mp4 -vf 'fps=12,scale=960:-1:flags=lanczos,split[s0][s1];[s0]palettegen[p];[s1][p]paletteuse' -loop 0 ../../assets/launch.gif
 ```
 
-CLI is pinned at HyperFrames 0.9.2. It may need to download browser/rendering assets on first use. The source is available for inspection and modification under the repository's MIT license; upstream HyperFrames retains its own license.
+CLI is pinned at HyperFrames 0.9.2. It may need to download browser/rendering assets on first use. The source is available for inspection and modification under the repository's MITNC-1.0 license; upstream HyperFrames retains its own license.
