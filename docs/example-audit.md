@@ -4,7 +4,7 @@ This is an illustrative audit of an imaginary CLI, not output from a live scan o
 
 | # | Check | Status | Evidence / smallest next step |
 |---|---|---|---|
-| 1 | Demo GIF | FAIL | Referenced file is missing; record a real first run. |
+| 1 | Visual proof | FAIL | Referenced image is missing; capture the real result of a first run. |
 | 2 | One-liner | PASS | README clearly names audience, task, and result. |
 | 3 | One-command install | UNKNOWN | Command/example documented; not executed. |
 | 4 | Immediate trial | FAIL | No working trial or video supplied. |
@@ -21,4 +21,4 @@ This is an illustrative audit of an imaginary CLI, not output from a live scan o
 | 15 | Show HN brief | FAIL | Author facts and trial evidence still missing. |
 | 16 | Response coverage | FAIL | No owner or availability agreed. |
 
-First improvements: repair the demo, verify first use, add useful issue intake. Before publicity, establish history-scan evidence and the actual release/trial state. Do not turn these fictional outcomes into claims about this repository.
+First improvements: repair the visual, verify first use, add useful issue intake. Before publicity, establish history-scan evidence and the actual release/trial state. Do not turn these fictional outcomes into claims about this repository.

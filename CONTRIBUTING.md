@@ -1,12 +1,14 @@
 # Contributing
 
-Clone the repository and create a branch. The skill lives in `skills/github-viral-launch/`; its entry point links to the launch playbook. No build is required to edit Markdown.
+Clone the repository and create a branch. The skill lives in `skills/github-viral-launch/`; its entry point links to the repository blueprint and the launch playbook. No build is required to edit Markdown.
 
 Run the same check as CI with Python 3.11 or newer:
 
 ```bash
 python3 scripts/check.py
 ```
+
+On Windows, use `python scripts/check.py`.
 
 To inspect skill discovery without installing:
 

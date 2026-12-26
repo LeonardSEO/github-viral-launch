@@ -31,12 +31,12 @@ For each row report `# | status | evidence | smallest fix`. Cite files and lines
 
 | # | Launch point | Evidence and smallest useful improvement |
 |---|---|---|
-| 1 | Demo GIF near the README top | A working embedded recording shows the main operation and recognizable output. Aim for 5–10 seconds, legible text, and no sensitive data. Never fabricate runtime output. A storyboard or placeholder remains FAIL until real media exists. Explain a suitable visual equivalent when a GIF would hide the project's value. |
-| 2 | One-line description | Near the top, say what it does, for whom, and the concrete outcome in plain words. Avoid unsupported superlatives. |
-| 3 | One-command install | A copyable project-appropriate command, honest prerequisites, and a nearby smallest working example. Follow through to useful output when execution is authorized and safe. Present-but-unexecuted commands are UNKNOWN for verification. Do not hide setup in opaque remote scripts or add a package manager just to claim one command. |
+| 1 | Visual proof near the README top | One still image or short recording shows the real result before the first command, legible at phone width and free of sensitive data. A GIF is optional: at most one, 5–10 seconds, below the quick start. Never fabricate runtime output. A storyboard, placeholder, logo, or decorative banner remains FAIL until real media exists. |
+| 2 | One-line description | The README opening and the live GitHub description make the same promise: what it does, for whom, and the concrete outcome in plain words. Aim for 70–100 characters in the GitHub description, result first. Avoid unsupported superlatives. |
+| 3 | One-command install | A copyable project-appropriate command, honest prerequisites, and the result the user should see, ideally within a minute. Follow through to useful output when execution is authorized and safe. Present-but-unexecuted commands are UNKNOWN for verification. Do not hide setup in opaque remote scripts or add a package manager just to claim one command. |
 | 4 | Live demo or immediate trial | A working playground, hosted demo, or short video link. Check accessibility and behavior when possible; a README URL alone is insufficient. Explain N/A when the project cannot sensibly offer a demo. |
 | 5 | License | An actual license file with consistent package metadata and clear coverage. Do not choose/replace the license or invent copyright ownership for the maintainer. Identify the decision needed when absent. |
-| 6 | Repository topics | Inspect live GitHub topics and propose relevant purpose, ecosystem, and audience terms. Verify current limits if needed; avoid unrelated popular keywords. |
+| 6 | Repository topics | Inspect live GitHub topics and propose 8–12 relevant purpose, ecosystem, and audience terms (GitHub's maximum is 20). Avoid unrelated popular keywords. |
 | 7 | Social preview | Verify the configured preview, not just a checked-in image. Prepare a readable project name, one promise, and real visual. GitHub currently recommends PNG/JPG/GIF under 1 MB, 1280×640 for best display; check official guidance before generating/uploading. Inaccessible settings mean UNKNOWN, with an asset or exact manual step supplied. |
 | 8 | Passing CI | Inspect the latest relevant default-branch run and commit. Distinguish failure, pending, no CI, and inaccessible state. Fix relevant failures within scope; avoid decorative badges or broad CI rewrites. Documentation-only repos can justify lighter checks. |
 | 9 | Secrets absent from git history | Establish existing scan scope, available history/refs, and protection settings. Use approved existing tools with redacted output. A clean tree or no alert is not a history scan. Incomplete evidence means UNKNOWN; PASS must state the actual scan scope and cannot guarantee absence. For a likely live credential, withhold the value, prioritize authorized revocation/rotation, and defer publicity until contained. Deletion/history cleanup alone does not invalidate credentials. History rewrites require separate approval. |
@@ -48,7 +48,7 @@ For each row report `# | status | evidence | smallest fix`. Cite files and lines
 | 15 | Show HN preparation | Check suitability and current HN/Show HN rules: something people can try, not a signup page. Prepare an author facts brief covering use, audience, motivation, implementation facts, limitations, URLs, and questions to answer in their own words. Current HN rules prohibit generated posts and generated/AI-edited comments: do not supply paste-ready HN titles/posts/comments, rewrite submissions, or automate posting. PASS means a complete compliant preparation brief; report publication separately. Explain N/A when unsuitable. |
 | 16 | First issue response within a day | A realistic launch coverage plan names owner, timezone, two daily triage windows, backup/escalation, and a 24-hour first-response target. A first reply acknowledges/routes; it need not resolve. Distinguish plans from observed response times. If capacity is insufficient, record the gap and propose an honest sustainable expectation. |
 
-Read [launch-playbook.md](references/launch-playbook.md) for launch assets, channel selection, response coverage, measurement, and diagnosis.
+Read [repo-blueprint.md](references/repo-blueprint.md) before proposing or writing a name, description, visual, or README. Read [launch-playbook.md](references/launch-playbook.md) for launch assets, channel selection, timing, response coverage, measurement, and diagnosis.
 
 ## Choose what to fix
 
@@ -56,7 +56,7 @@ Lead with the three changes most likely to improve **understanding → trial →
 
 Resolve actual secret exposure, misleading claims, a broken promised first run, and unresolved permission to distribute before recommending a traffic push. Favor items 1–5 for initial polish, discovery/credibility in 6–8, then contribution and launch operations in 10–16. Item 9 belongs before publication.
 
-This is not a universal 16/16 gate. A missing GIF need not delay a useful release; a compromised credential cannot be offset by a great README. Separate blockers from acceptable omissions. Do not expand into trademark clearance, a general security audit, or product rebuilding without a concrete reason and scope.
+This is not a universal 16/16 gate. A missing visual need not delay a useful release; a compromised credential cannot be offset by a great README. Separate blockers from acceptable omissions. Do not expand into trademark clearance, a general security audit, or product rebuilding without a concrete reason and scope.
 
 ## Implement and deliver
 
@@ -81,6 +81,7 @@ Original synthesis of the user's 16-point checklist, informed by [open-source-ma
 Verify changing platform rules against primary sources when applying them:
 
 - [GitHub social preview guidance](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/customizing-your-repositorys-social-media-preview)
+- [GitHub topics](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics)
 - [GitHub sensitive-data removal](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository)
 - [HN guidelines](https://news.ycombinator.com/newsguidelines.html) and [Show HN rules](https://news.ycombinator.com/showhn.html)
 

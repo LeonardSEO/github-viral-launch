@@ -1,6 +1,6 @@
 # Launch audit of this repository
 
-Observed 2 November 2026. Angle: a reusable agent skill that turns a fixed checklist into evidence and small, useful improvements. Primary destination: this GitHub repository and its install command. No external promotional posts were made.
+Observed 2 November 2026 with the v0.1.0 checklist, when check 1 still asked for a GIF. The rows below are unchanged since then. Angle: a reusable agent skill that turns a fixed checklist into evidence and small, useful improvements. Primary destination: this GitHub repository and its install command. No external promotional posts were made.
 
 | # | Check | Status | Evidence / remaining action |
 |---|---|---|---|

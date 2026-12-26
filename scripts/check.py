@@ -4,7 +4,7 @@ import re
 
 root = Path(__file__).resolve().parents[1]
 skill = root / "skills/github-viral-launch/SKILL.md"
-text = skill.read_text()
+text = skill.read_text(encoding="utf-8")
 assert text.startswith("---\nname: github-viral-launch\ndescription: ")
 assert len(text.split("---", 2)[1].split("description: ", 1)[1].strip()) > 0
 rows = [int(n) for n in re.findall(r"^\| (\d+) \|", text, re.M)]
@@ -12,7 +12,9 @@ assert rows == list(range(1, 17)), "The launch audit must keep all 16 points in 
 for md in root.rglob("*.md"):
     if ".git" in md.parts:
         continue
-    for target in re.findall(r"!?\[[^\]]*\]\(([^)]+)\)", md.read_text()):
+    # Fenced blocks hold templates and commands, not links a reader can follow.
+    prose = re.sub(r"^(`{3,}).*?^\1`*$", "", md.read_text(encoding="utf-8"), flags=re.M | re.S)
+    for target in re.findall(r"!?\[[^\]]*\]\(([^)]+)\)", prose):
         if "://" in target or target.startswith("#"):
             continue
         path = target.split("#", 1)[0]
