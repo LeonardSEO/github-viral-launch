@@ -1,7 +1,8 @@
 # Changelog
 
-## Unreleased
+## 0.2.0 — 2026-12-26
 
+- **License change:** this release is under MITNC-1.0. Version 0.1.0 was released under MIT. See [LICENSE](LICENSE).
 - Added a repository blueprint: targets for the name, description, topics, and visuals, a README template, and the evidence behind each number.
 - Check 1 now asks for visual proof of the result. A GIF is optional, and a logo or decorative banner does not count.
 - The launch playbook now concentrates attention on one day, tests the quick start with real people first, and explains the conflicting evidence on posting times.
