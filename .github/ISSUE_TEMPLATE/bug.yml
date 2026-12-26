@@ -5,7 +5,7 @@ body:
     id: reproduce
     attributes:
       label: Reproduction
-      description: Prompt, sanitized input, and steps. Leave out credentials and private repository details.
+      description: What did you ask the agent, and what happened next? Remove secrets and anything from a private repo.
     validations:
       required: true
   - type: textarea
@@ -19,7 +19,7 @@ body:
     attributes:
       label: Agent, version, and operating system
       description: Optional. Installation and skill invocation differ between agents and platforms.
-      placeholder: Codex CLI 1.2.3 on Windows 11
+      placeholder: Claude Code 2.x, macOS
   - type: input
     id: installer
     attributes:

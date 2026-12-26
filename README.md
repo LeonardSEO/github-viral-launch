@@ -15,13 +15,13 @@ npx skills add LeonardSEO/github-viral-launch --skill github-viral-launch
 
 **A stronger launch starts before the announcement.** This skill examines the repo, identifies the highest-value improvements, and prepares a launch around an actual useful result. It pursues organic reach without promising stars or manufacturing engagement.
 
-[Read the skill](skills/github-viral-launch/SKILL.md) · [Watch the 8-second overview](assets/launch.mp4) · Worked audits: [CLI](docs/example-audit.md), [documentation only](docs/example-audit-docs-only.md) · [Ask a question](https://github.com/LeonardSEO/github-viral-launch/discussions)
+[Read the skill](skills/github-viral-launch/SKILL.md) · [Watch the 8-second overview](assets/launch.mp4) · Worked audits: [CLI](docs/example-audit.md), [documentation only](docs/audit-night-shift-handbook.md) · [Ask a question](https://github.com/LeonardSEO/github-viral-launch/discussions)
 
 ## Use it
 
 You need Git and Node.js 22.20 or newer for the installer, and an agent that supports SKILL.md. The installer lets you select your supported agent; the skill itself needs no API key or runtime dependency. GitHub credentials are needed only for operations that require access to your repositories.
 
-On Windows, see the [tested PowerShell steps](docs/install-windows.md).
+On Windows, see the [tested PowerShell steps](docs/windows.md).
 
 After installation, ask your agent:
 

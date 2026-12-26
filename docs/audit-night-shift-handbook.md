@@ -1,6 +1,6 @@
-# Worked example — fictional documentation-only repository
+# Night Shift Handbook: auditing a repo without software
 
-An illustrative audit of an imaginary project, not output from a live scan. **Night Shift Handbook** is a set of Markdown checklists for volunteers who run a homeless shelter overnight. There is no software. Coordinators read the pages on GitHub and print a PDF edition for the front desk.
+This project is made up, and so are its results. **Night Shift Handbook** is a set of Markdown checklists for volunteers who run a homeless shelter overnight. There is no software. Coordinators read the pages on GitHub and print a PDF edition for the front desk.
 
 The auditor had a local clone and could open the public repository page while signed out. Repository settings and the full Git history were not available.
 

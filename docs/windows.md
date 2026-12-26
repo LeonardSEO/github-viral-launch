@@ -31,7 +31,7 @@ skills-lock.json
 npx --yes skills list --json
 ```
 
-Look for `"name": "github-viral-launch"` with `"status": "tracked"`. The `agents` list can be empty when the agent is not installed on that computer. Open the same project in Codex and use `$github-viral-launch`.
+Look for `"name": "github-viral-launch"` with `"status": "tracked"`. In our test the `agents` list was empty on a computer without Codex, while the skill was installed and tracked. Open the same project in Codex and use `$github-viral-launch`.
 
 ## If PowerShell blocks npx
 
@@ -48,4 +48,4 @@ If you see `npx.ps1 cannot be loaded because running scripts is disabled on this
 | Skills CLI | 1.12.2 |
 | Agent target | Codex, project scope |
 
-Installation and discovery were tested; opening the skill inside Codex on Windows was not. [The Windows job](../.github/workflows/validate.yml) repeats the installation on every push and pull request.
+Installation and discovery were tested; opening the skill inside Codex on Windows was not. [The Windows job](../.github/workflows/validate.yml) installs the skill from the checked-out revision on every push and pull request. It does not repeat the download from GitHub.
